@@ -1,0 +1,32 @@
+{
+  "doc_1.pdf": {
+    "registration_number": "REG/KA/BLR/2026/8849",
+    "survey_number": "BLR-S-345/A",
+    "owner_name": "Rajesh Kumar",
+    "property_address": "Flat 402, Sunshine Residency, Indiranagar, Bangalore, Karnataka - 560038",
+    "registration_date": "12/03/2026",
+    "property_area": "1250 sq.ft",
+    "authority_name": "Sub-Registrar Office Indiranagar",
+    "true_risk": "LOW"
+  },
+  "doc_2.pdf": {
+    "registration_number": "REG/DL/ND/2025/1102",
+    "survey_number": "ND-S-88/9A",
+    "owner_name": "Amit Sharma",
+    "property_address": "H-15, Green Park Main, New Delhi - 110016",
+    "registration_date": "24/09/2025",
+    "property_area": "2400 sq.ft",
+    "authority_name": "Registrar Office South Delhi",
+    "true_risk": "LOW"
+  },
+  "doc_3.pdf": {
+    "registration_number": "REG/MH/MUM/2026/4561",
+    "survey_number": "MUM-S-909",
+    "owner_name": "Priya Patel",
+    "property_address": "B-1202, Sea Breeze Apartments, Bandra West, Mumbai, Maharashtra - 400050",
+    "registration_date": "05/01/2026",
+    "property_area": "950 sq.ft",
+    "authority_name": "Sub-Registrar Office Bandra",
+    "true_risk": "LOW"
+  }
+}
